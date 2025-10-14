@@ -16,10 +16,10 @@ Mate ma super image blender
 You can make a list : 
 
 Ce que je devrais faire dans les prochains jours : 
-- envoyer paître Caro et re-poser du TT
-- prévenir que je ne pourrais pas venir : 
-    1. goshin 
-    1. programme Care
+- rien de compromettant
+- encore rien de compromettant
+    1. lapin
+    1. escargot
 
 ## Math formula
 
