@@ -1,7 +1,7 @@
 ## This is a title and not a comment
 This is a markdown file
 
-you can write down some url link :
+you can write down some url link:
 
 [Github](https://github.com/)
 
